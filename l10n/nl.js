@@ -9,7 +9,7 @@ OC.L10N.register(
     "Number of shares <em>(per type and permission setting)</em>" : "Aantal shares <em>(per type en machtiging-instelling)</em>",
     "PHP environment <em>(version, memory limit, max. execution time, max. file size)</em>" : "PHP omgeving <em>(versie, geheugenlimiet, max. uitvoeringstijd, max. bestandsomvang)</em>",
     "Server instance details <em>(version, memcache used, status of locking/previews/avatars)</em>" : "Server details <em>(versie, memcache gebruikt, status van locking/previews/avatars)</em>",
-    "Statistic <em>(number of files, users, storages per type, comments and tags)</em>" : "Statistiek <em>(aantal bestanden, gebruikers, opslag per type, reacties en tags)</em>",
+    "Statistic <em>(number of files, users, storages per type, comments and tags)</em>" : "Statistiek <em>(aantal bestanden, gebruikers, opslag per type, reacties en labels)</em>",
     "Usage survey" : "Gebruikersonderzoek",
     "Help improve Nextcloud" : "Help Nextcloud verbeteren",
     "Do you want to help us to improve Nextcloud by providing some anonymized data about your setup and usage? You can disable it at any time in the admin settings again." : "Wil je ons helpen om Nextcloud te verbeteren, door geanonimiseerde gegevens over je installatie en gebruik te delen? Je kunt dit altijd weer uitzetten bij de beheerdersinstellingen.",
