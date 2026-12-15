@@ -9,13 +9,16 @@ declare(strict_types=1);
 
 namespace OCA\Survey_Client\Controller;
 
+use OCA\Survey_Client\AuditLog\Operation;
 use OCA\Survey_Client\BackgroundJobs\AdminNotification;
 use OCA\Survey_Client\BackgroundJobs\MonthlyReport;
 use OCA\Survey_Client\Collector;
+use OCP\AppFramework\Http;
 use OCP\AppFramework\Http\DataResponse;
 use OCP\AppFramework\OCSController;
 use OCP\AppFramework\Services\IAppConfig;
 use OCP\BackgroundJob\IJobList;
+use OCP\EventDispatcher\IEventDispatcher;
 use OCP\IRequest;
 use OCP\Notification\IManager;
 
@@ -27,6 +30,7 @@ class EndpointController extends OCSController {
 		protected IJobList $jobList,
 		protected IManager $manager,
 		protected IAppConfig $appConfig,
+		protected IEventDispatcher $eventDispatcher,
 	) {
 		parent::__construct($appName, $request);
 	}
@@ -41,6 +45,7 @@ class EndpointController extends OCSController {
 		$notification = $this->manager->createNotification();
 		$notification->setApp('survey_client');
 		$this->manager->markProcessed($notification);
+		$this->eventDispatcher->dispatchTyped(Operation::MonthlyReportEnabled->event('Monthly usage survey report was enabled'));
 
 		return new DataResponse();
 	}
@@ -58,6 +63,10 @@ class EndpointController extends OCSController {
 		$notification = $this->manager->createNotification();
 		$notification->setApp('survey_client');
 		$this->manager->markProcessed($notification);
+		$this->eventDispatcher->dispatchTyped(Operation::MonthlyReportDisabled->event(
+			'Monthly usage survey report was disabled (never ask again: %s)',
+			['never' => $never ? 'yes' : 'no'],
+		));
 
 		return new DataResponse();
 	}
@@ -66,6 +75,10 @@ class EndpointController extends OCSController {
 	 * @return DataResponse
 	 */
 	public function sendReport(): DataResponse {
-		return $this->collector->sendReport();
+		$response = $this->collector->sendReport();
+		if ($response->getStatus() === Http::STATUS_OK) {
+			$this->eventDispatcher->dispatchTyped(Operation::ReportSent->event('Usage survey report was sent'));
+		}
+		return $response;
 	}
 }
