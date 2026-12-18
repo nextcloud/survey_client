@@ -1,8 +1,8 @@
 OC.L10N.register(
     "survey_client",
     {
-    "Last report sent on: {on}" : "Laatste rapportage verstuurd op: {on}",
-    "An error occurred while sending your report." : "Er trad een fout op bij het versturen van je rapport",
+    "Last report sent on: {on}" : "Laatste rapportage verzonden op: {on}",
+    "An error occurred while sending your report." : "Er is een fout opgetreden bij het verzenden van je rapport",
     "App list <em>(for each app: name, version, enabled status)</em>" : "Applijst <em>(voor elke app: naam, versie, ingeschakeld?)</em>",
     "Database environment <em>(type, version, database size)</em>" : "Databaseomgeving <em>(type, versie, databasegrootte)</em>",
     "Encryption information <em>(is it enabled?, what is the default module)</em>" : "Versleutelingsinformatie <em>(ingeschakeld?, wat is de standaardmodule)</em>",
@@ -13,18 +13,18 @@ OC.L10N.register(
     "Usage survey" : "Gebruiksonderzoek",
     "Help improve Nextcloud" : "Help Nextcloud verbeteren",
     "Do you want to help us to improve Nextcloud by providing some anonymized data about your setup and usage? You can disable it at any time in the admin settings again." : "Wil je ons helpen om Nextcloud te verbeteren, door geanonimiseerde gegevens over je installatie en gebruik te delen? Je kunt dit altijd weer uitzetten bij de beheerdersinstellingen.",
-    "Send usage" : "Gebruiksgegevens versturen",
+    "Send usage" : "Gebruiksgegevens verzenden",
     "Not now" : "Niet nu",
     "Never ask again" : "Nooit meer vragen",
     "Never" : "Nooit",
-    "Sends anonymized data to Nextcloud to help us to improve Nextcloud." : "Verstuurt geanonimiseerde gegevens naar Nextcloud om ons te helpen Nextcloud te verbeteren.",
-    "Sends anonymized data to Nextcloud to help us to improve Nextcloud. You\n\t\talways have full control over the content sent to Nextcloud and can disable\n\t\tit again at any time." : "Verstuurt geanonimiseerde gegevens naar Nextcloud om ons te helpen Nextcloud te\n\t\tverbeteren. Je hebt altijd volledige controle over de gegevens die naar Nextcloud\n\t\tworden verstuurd en kunt het altijd weer uitschakelen.",
+    "Sends anonymized data to Nextcloud to help us to improve Nextcloud." : "Verzendt geanonimiseerde gegevens naar Nextcloud om ons te helpen Nextcloud te verbeteren.",
+    "Sends anonymized data to Nextcloud to help us to improve Nextcloud. You\n\t\talways have full control over the content sent to Nextcloud and can disable\n\t\tit again at any time." : "Verzendt geanonimiseerde gegevens naar Nextcloud om ons te helpen Nextcloud te\n\t\tverbeteren. Je hebt altijd volledige controle over de gegevens die naar Nextcloud\n\t\tworden verzonden en kunt het altijd weer uitschakelen.",
     "You can help improve Nextcloud by sending us some data about your current setup and usage." : "Je kunt ons helpen Nextcloud te verbeteren door gegevens over je installatie en gebruik te delen.",
     "We take your privacy seriously. Sending data is disabled by default, and should you choose to turn it on, it will be anonymized first, and you are given the option of what things to share. Upon receiving a report, the previous one is removed. To delete the stored usage data, upload an empty report by unchecking all of the boxes then sending a new report." : "Wij nemen jouw privacy serieus. Het verzenden van gegevens is standaard uitgeschakeld, en als je ervoor kiest om dit in te schakelen, worden de gegevens eerst geanonimiseerd en krijg je de optie te kiezen wat er gedeeld mag worden. Bij de ontvangst van een rapportage wordt het vorige verwijderd. Om de opgeslagen gebruiksgegevens te verwijderen, kun je een lege rapportage uploaden door alle vakjes uit te schakelen en vervolgens een nieuwe rapportage te verzenden.",
-    "Send new report now" : "Nu een nieuw rapport versturen",
-    "Send usage survey monthly" : "Maandelijks gebruiksrapport versturen",
-    "Data to send" : "Te versturen gegevens",
+    "Send new report now" : "Nu een nieuw rapport verzenden",
+    "Send usage survey monthly" : "Maandelijks gebruiksrapport verzenden",
+    "Data to send" : "Te verzenden gegevens",
     "Last report" : "Laatste rapport",
-    "Last report sent on: %s" : "Laatste reportage verstuurd op %s"
+    "Last report sent on: %s" : "Laatste rapport verzonden op: %s"
 },
 "nplurals=2; plural=(n != 1);");
