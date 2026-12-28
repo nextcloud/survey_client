@@ -1,19 +1,30 @@
 OC.L10N.register(
     "survey_client",
     {
+    "Last report sent on: {on}" : "ส่งรายงานครั้งล่าสุดเมื่อ: {on}",
     "An error occurred while sending your report." : "เกิดข้อผิดพลาดขณะส่งรายงาน",
+    "App list <em>(for each app: name, version, enabled status)</em>" : "รายการแอป <em>(สำหรับแต่ละแอป: ชื่อ เวอร์ชัน สถานะการเปิดใช้)</em>",
     "Database environment <em>(type, version, database size)</em>" : "สภาพแวดล้อมฐานข้อมูล<em>(ประเภท, รุ่น, ขนาดของฐานข้อมูล)</em>",
     "Encryption information <em>(is it enabled?, what is the default module)</em>" : "ข้อมูลการเข้ารหัส <em>(เปิดใช้งานหรือไม่? โมดูลค่าเริ่มต้นคืออะไร)</em>",
+    "Number of shares <em>(per type and permission setting)</em>" : "จำนวนการแชร์ <em>(แยกตามชนิดและการตั้งค่าสิทธิ์)</em>",
     "PHP environment <em>(version, memory limit, max. execution time, max. file size)</em>" : "สภาพแวดล้อม PHP <em>(รุ่น, ขีดจำกัดหน่วยความจำ, เวลาดำเนินการสูงสุด, ขนาดไฟล์สูงสุด)</em>",
+    "Server instance details <em>(version, memcache used, status of locking/previews/avatars)</em>" : "รายละเอียดอินสแตนซ์เซิร์ฟเวอร์ <em>(เวอร์ชัน memcache ที่ใช้ สถานะการล็อก ตัวอย่าง และรูปประจำตัว)</em>",
+    "Statistic <em>(number of files, users, storages per type, comments and tags)</em>" : "สถิติ <em>(จำนวนไฟล์ ผู้ใช้ ที่จัดเก็บข้อมูลแยกตามชนิด ความคิดเห็น และแท็ก)</em>",
     "Usage survey" : "แบบสำรวจการใช้งาน",
+    "Help improve Nextcloud" : "ช่วยปรับปรุง Nextcloud",
     "Do you want to help us to improve Nextcloud by providing some anonymized data about your setup and usage? You can disable it at any time in the admin settings again." : "คุณต้องการช่วยให้เราพัฒนา Nextcloud ให้ดีขึ้น โดยการให้ข้อมูลที่ไม่ระบุตัวตนเกี่ยวกับการติดตั้งและใช้งานของคุณหรือไม่ คุณสามารถปิดได้ทุกเมื่อในการตั้งค่าผู้ดูแล",
     "Send usage" : "ส่งการใช้งาน",
     "Not now" : "ไม่ใช่ตอนนี้",
+    "Never ask again" : "ไม่ต้องถามอีก",
     "Never" : "ไม่เคย",
+    "Sends anonymized data to Nextcloud to help us to improve Nextcloud." : "ส่งข้อมูลที่ไม่ระบุตัวตนไปยัง Nextcloud เพื่อช่วยเราปรับปรุง Nextcloud",
+    "Sends anonymized data to Nextcloud to help us to improve Nextcloud. You\n\t\talways have full control over the content sent to Nextcloud and can disable\n\t\tit again at any time." : "ส่งข้อมูลที่ไม่ระบุตัวตนไปยัง Nextcloud เพื่อช่วยเราปรับปรุง Nextcloud คุณ\n\t\tควบคุมเนื้อหาที่ส่งไปยัง Nextcloud ได้อย่างเต็มที่เสมอ และปิดใช้\n\t\tได้อีกครั้งทุกเมื่อ",
     "You can help improve Nextcloud by sending us some data about your current setup and usage." : "คุณสามารถช่วยพัฒนา Nextcloud โดยการส่งข้อมูลเกี่ยวกับการติดตั้งและการใช้งานของคุณ",
+    "We take your privacy seriously. Sending data is disabled by default, and should you choose to turn it on, it will be anonymized first, and you are given the option of what things to share. Upon receiving a report, the previous one is removed. To delete the stored usage data, upload an empty report by unchecking all of the boxes then sending a new report." : "เราให้ความสำคัญกับความเป็นส่วนตัวของคุณอย่างจริงจัง การส่งข้อมูลถูกปิดใช้โดยค่าเริ่มต้น และหากคุณเลือกเปิดใช้ ข้อมูลจะถูกทำให้ไม่ระบุตัวตนก่อน และคุณเลือกได้ว่าจะแบ่งปันข้อมูลใด เมื่อได้รับรายงานใหม่ รายงานก่อนหน้าจะถูกลบ หากต้องการลบข้อมูลการใช้งานที่จัดเก็บไว้ ให้อัปโหลดรายงานเปล่าโดยยกเลิกการเลือกทุกช่องแล้วส่งรายงานใหม่",
     "Send new report now" : "ส่งรายงานใหม่ตอนนี้",
     "Send usage survey monthly" : "ส่งแบบสำรวจการใช้งานทุกเดือน",
     "Data to send" : "ข้อมูลที่จะส่ง",
-    "Last report" : "รายงานล่าสุด"
+    "Last report" : "รายงานล่าสุด",
+    "Last report sent on: %s" : "ส่งรายงานครั้งล่าสุดเมื่อ: %s"
 },
 "nplurals=1; plural=0;");
