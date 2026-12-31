@@ -1,7 +1,7 @@
 OC.L10N.register(
     "survey_client",
     {
-    "Last report sent on: {on}" : "Senaste rapporten skickad den: {on}",
+    "Last report sent on: {on}" : "Senaste rapporten skickades: {on}",
     "An error occurred while sending your report." : "Ett fel uppstod när rapporten skickades.",
     "App list <em>(for each app: name, version, enabled status)</em>" : "Applista <em>(för varje app: namn, version, aktiveringsstatus)</em>",
     "Database environment <em>(type, version, database size)</em>" : "Databasmiljö <em>(typ, version, databasstorlek)</em>",
@@ -25,6 +25,6 @@ OC.L10N.register(
     "Send usage survey monthly" : "Skicka användningsundersökningen varje månad",
     "Data to send" : "Data som ska skickas",
     "Last report" : "Senaste rapporten",
-    "Last report sent on: %s" : "Senaste rapporten skickad den: %s"
+    "Last report sent on: %s" : "Senaste rapporten skickades: %s"
 },
 "nplurals=2; plural=(n != 1);");
