@@ -7,7 +7,7 @@ OC.L10N.register(
     "Database environment <em>(type, version, database size)</em>" : "Databaseomgeving <em>(type, versie, databasegrootte)</em>",
     "Encryption information <em>(is it enabled?, what is the default module)</em>" : "Versleutelingsinformatie <em>(ingeschakeld?, wat is de standaardmodule)</em>",
     "Number of shares <em>(per type and permission setting)</em>" : "Aantal delingen <em>(per type en rechteninstelling)</em>",
-    "PHP environment <em>(version, memory limit, max. execution time, max. file size)</em>" : "PHP-omgeving <em>(versie, geheugenlimiet, max. uitvoeringstijd, max. bestandsomvang)</em>",
+    "PHP environment <em>(version, memory limit, max. execution time, max. file size)</em>" : "PHP-omgeving <em>(versie, geheugenlimiet, max. uitvoeringstijd, max. bestandsgrootte)</em>",
     "Server instance details <em>(version, memcache used, status of locking/previews/avatars)</em>" : "Serverdetails <em>(versie, memcache gebruikt, status van locking/previews/avatars)</em>",
     "Statistic <em>(number of files, users, storages per type, comments and tags)</em>" : "Statistiek <em>(aantal bestanden, gebruikers, opslag per type, reacties en labels)</em>",
     "Usage survey" : "Gebruiksonderzoek",
